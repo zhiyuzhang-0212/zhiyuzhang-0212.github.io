@@ -58,7 +58,7 @@
       },
       {
         "date": "2026.10",
-        "content": "<strong>MOSS-Image</strong> 发布——开源 5B 文生图模型，支持中英文长文本渲染与布局控制（<strong>GitHub 约 3.0k★</strong>，<strong>Hugging Face 累计下载量约 964 万</strong>，月均约 610 万）。"
+        "content": "<strong>MOSS-Image</strong> 发布——开源 5B 文生图模型，支持中英文长文本渲染与布局控制（<strong>GitHub 约 3.2k★</strong>，<strong>Hugging Face 累计下载量约 961 万</strong>，月均约 600 万）。"
       },
       {
         "date": "2026.02",
@@ -93,7 +93,7 @@
         "authors": "MOSI.AI",
         "venue": "技术报告 · OpenMOSS",
         "year": "2026",
-        "description": "MOSS-Image 是一个面向文字密集、布局复杂图像的开源文生图系统，主干为从零预训练的 5B 单流扩散 Transformer。自然语言描述与结构化 JSON 布局共用同一条文本条件通路，支持中英文长文本渲染、精确的布局控制与最长 4K tokens 的提示词；配套的智能体式提示词增强模块可将简短需求扩展为详细的内容与布局规划。模型在长文本渲染上达到开源模型 SOTA，并在人类偏好评测 RealLayoutArena 的端到端对比中位列第二，仅次于 GPT Image 2。发布以来已获得 <strong>GitHub 约 3.0k★</strong> 与 <strong>Hugging Face 累计约 964 万次下载</strong>（月均约 610 万次）。",
+        "description": "MOSS-Image 是一个面向文字密集、布局复杂图像的开源文生图系统，主干为从零预训练的 5B 单流扩散 Transformer。自然语言描述与结构化 JSON 布局共用同一条文本条件通路，支持中英文长文本渲染、精确的布局控制与最长 4K tokens 的提示词；配套的智能体式提示词增强模块可将简短需求扩展为详细的内容与布局规划。模型在长文本渲染上达到开源模型 SOTA，并在人类偏好评测 RealLayoutArena 的端到端对比中位列第二，仅次于 GPT Image 2。发布以来已获得 <strong>GitHub 约 3.2k★</strong> 与 <strong>Hugging Face 累计约 961 万次下载</strong>（月均约 600 万次）。",
         "tags": [
           "文生图",
           "扩散模型",
